@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Name – Your Profession</title>
+<meta name="description" content="Portfolio of Your Name, Your Profession.">
+<style>
+  :root {
+    --bg: #eef2f6;
+    --text: #14213d;
+    --muted: #55627a;
+    --line: #c9d3e0;
+    --accent: #2b4eff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101827;
+      --text: #e8eef9;
+      --muted: #9aa8c2;
+      --line: #2a3750;
+      --accent: #7f98ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 18px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  a { color: var(--accent); }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+
+  header.top { padding: 24px 0; }
+  header.top .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  header.top a { color: var(--muted); text-decoration: none; margin-left: 20px; }
+  header.top a:first-child { margin-left: 0; color: var(--text); font-weight: 600; }
+  header.top a:hover { color: var(--accent); }
+  nav a:first-child { margin-left: 0; }
+
+  .hero { padding: 80px 0 64px; }
+  h1 {
+    font: 700 clamp(2.6rem, 8vw, 4.5rem)/1.05 Georgia, "Iowan Old Style", serif;
+    letter-spacing: -0.02em;
+    margin: 0 0 20px;
+  }
+  .hero p { font-size: 1.25rem; color: var(--muted); max-width: 34em; margin: 0 0 28px; }
+  .button {
+    display: inline-block; padding: 12px 22px; border-radius: 6px;
+    background: var(--accent); color: #fff; text-decoration: none; font-weight: 600;
+  }
+  .button:hover { filter: brightness(1.1); }
+
+  section { padding: 56px 0; border-top: 1px solid var(--line); }
+  h2 { font: 700 1.8rem/1.2 Georgia, serif; margin: 0 0 24px; }
+
+  .project { padding: 20px 0; border-bottom: 1px solid var(--line); }
+  .project:first-of-type { padding-top: 0; }
+  .project h3 { margin: 0 0 4px; font-size: 1.15rem; }
+  .project p { margin: 0; color: var(--muted); }
+
+  .skills { padding: 0; margin: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+  .skills li { border: 1px solid var(--line); border-radius: 999px; padding: 4px 14px; font-size: 0.95rem; }
+
+  footer { padding: 40px 0 56px; color: var(--muted); font-size: 0.95rem; border-top: 1px solid var(--line); }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="#top">Your Name</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <div class="hero">
+    <div class="wrap">
+      <h1>Hi, I’m Your Name.</h1>
+      <p>I’m a [your profession] who [what you help people do]. Based in [your city].</p>
+      <a class="button" href="#contact">Get in touch</a>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <h2>About me</h2>
+      <p>Write two or three sentences about your background, what you enjoy, and the kind of work you want to do.</p>
+      <p>Add one more sentence about what makes you different, or what you are doing now.</p>
+      <ul class="skills" aria-label="Skills">
+        <li>Skill one</li>
+        <li>Skill two</li>
+        <li>Skill three</li>
+        <li>Skill four</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <h2>Selected work</h2>
+
+      <div class="project">
+        <h3><a href="https://github.com/yourusername/project-one">Project one title</a></h3>
+        <p>One or two lines: what it was, what you did, and the result.</p>
+      </div>
+
+      <div class="project">
+        <h3><a href="https://github.com/yourusername/project-two">Project two title</a></h3>
+        <p>One or two lines: what it was, what you did, and the result.</p>
+      </div>
+
+      <div class="project">
+        <h3><a href="https://github.com/yourusername/project-three">Project three title</a></h3>
+        <p>One or two lines: what it was, what you did, and the result.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p>Want to work together or just say hello? Email me at
+        <a href="mailto:you@example.com">you@example.com</a>.</p>
+      <p>
+        <a href="https://linkedin.com/in/yourname">LinkedIn</a> ·
+        <a href="https://github.com/yourusername">GitHub</a>
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Your Name</div>
+</footer>
+
+</body>
+</html>
