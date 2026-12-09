@@ -556,6 +556,17 @@ main > .chapter:nth-of-type(even) { background: linear-gradient(160deg,var(--ban
 .feature-card { align-self:center; background:var(--glass); border:var(--hairline) solid var(--photo-outline); border-radius:var(--card-radius); box-shadow:var(--plate-shadow); min-width:0; }
 .feature-link { display:block; border-radius:inherit; text-decoration:none; color:var(--ink); }
 .feature-photo { display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:cover; border-radius:var(--card-radius) var(--card-radius) 0 0; }
+/* Dark-theme treatment for the IEEE TENCON presentation photograph:
+   slightly lower exposure, richer contrast, and a restrained cool tone.
+   The original image remains unchanged and the light theme stays natural. */
+html[data-theme="dark"] .feature-photo {
+  filter: brightness(.78) contrast(1.08) saturate(.86);
+  transition: filter var(--speed) var(--ease);
+}
+html[data-theme="dark"] .feature-link:hover .feature-photo,
+html[data-theme="dark"] .feature-link:focus-visible .feature-photo {
+  filter: brightness(.9) contrast(1.06) saturate(.94);
+}
 .feature-caption { display:flex; align-items:center; justify-content:space-between; gap:var(--s2); padding:var(--s2) var(--s3); border-top:var(--hairline) solid var(--photo-outline); }
 .feature-caption strong { display:block; font:normal var(--plate-title)/1.12 var(--editorial); letter-spacing:-.038em; text-wrap:balance; }
 .feature-caption small { display:block; color:var(--muted); margin-top:var(--s1); font-size:var(--caption-type); }
